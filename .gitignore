@@ -1,0 +1,5 @@
+/vendor/
+/uploads/*
+!/uploads/.gitkeep
+/audio/*
+!/audio/.gitkeep
